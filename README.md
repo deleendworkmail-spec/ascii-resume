@@ -41,7 +41,7 @@ An animated visual effect created using mathematical functions and ASCII charact
 
 ### 3. ASCII Resume
 
-![ASCII-Profile][output.gif]
+![ASCII Resume](ASCII-Profile/output.gif)
 
 An animated terminal-based resume.
 
